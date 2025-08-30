@@ -1,0 +1,82 @@
+.one{
+	height: 50px;
+	width: 200px;
+	background-color: orange;
+	margin: 0 auto;
+	margin-top: 100px;
+	text-align: center;
+	border-radius: 30px;
+	padding: 10px;
+	transition: 2s ease;
+}
+.one:hover{
+	background-color: transparent;
+	border: 2px solid red;
+	transform: rotate(360deg);
+}
+.two{
+	height: 100px;
+	width: 100px;
+	background-color: transparent;
+	border: 1px solid black;
+	margin: 0 auto;
+	margin-top: 100px;
+	text-align: center;
+	border-radius: 100px;
+	padding: 10px;
+	transition: 2s ease;
+}
+.two:hover{
+	background-color: transparent;
+	box-shadow: 0px 20px 30px gray;
+	transform: scale(.95);
+}
+.three{
+	height: 50px;
+	width: 50px;
+	background-color: red;
+	border: 1px solid black;
+	border-radius: 50px;
+	text-align: center;
+	padding: 10px;
+	transition: 2s ease;	
+	animation-name: move;
+	animation-duration: 10s;
+	animation-delay: 10s;
+	animation-iteration-count: infinite;
+	position: relative;
+}
+@keyframes move{
+	0%{background-color: aqua; left: 0px; top: 0px; transform: scale(.5);}
+	10%{background-color: gray; left: 50px; top: 200px; transform: scale(1.5);}
+	20%{background-color: red; left: 100px; top: 0px; transform: scale(.75);}
+	30%{background-color: blue; left: 150px; top: 200px; transform: scale(1.25);}
+	40%{background-color: green; left: 200px; top: 0px; transform: scale(1.75);}
+	50%{background-color: yellow; left: 250px; top: 200px; transform: scale(.5);}
+	60%{background-color: red; left: 300px; top: 0px; transform: scale(1.5);}
+	70%{background-color: yellow; left: 350px; top: 200px; transform: scale(.75);}
+	80%{background-color: blue; left: 400px; top: 0px; transform: scale(1.25);}
+	90%{background-color: aqua; left: 450px; top: 200px; transform: scale(1.75);}
+	100%{background-color: green; left: 500px; top: 0px; transform: scale(1);}
+}
+.four{
+	height: 50px;
+	width: 50px;
+	background-color: red;
+	border: 1px solid black;
+	border-radius: 50px;
+	text-align: center;
+	padding: 10px;
+	transition: 2s ease;
+	margin: 0 auto;
+	margin-top: 100px;
+	animation-name: identifier;
+	animation-duration: 5s;
+	animation-delay: 5s;
+	animation-iteration-count: infinite;
+	position: relative;
+}
+@keyframes identifier {
+	from {background-color: red; transform: translateX(0px);}
+	to {background-color: green; transform: translateY(100px);}
+}
